@@ -120,8 +120,6 @@ def game_loop():
 
         # Control the speed of the game
         clock.tick(SPEED)
-
     pygame.quit()
     quit()
-
 game_loop()
